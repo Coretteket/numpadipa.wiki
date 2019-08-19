@@ -2,7 +2,7 @@
 ---
 - [Introduction](https://github.com/Coretteket/numpadipa/wiki/Home)
   - [Alternatives](https://github.com/Coretteket/numpadipa/wiki/Home#alternatives)
-  - [Concepts](https://github.com/Coretteket/numpadipa/wiki/Home#alternatives)
+  - [Concept](https://github.com/Coretteket/numpadipa/wiki/Home#alternatives)
   - [Implementation](https://github.com/Coretteket/numpadipa/wiki/Home#implementation)
 - [Installation](https://github.com/Coretteket/numpadipa/wiki/Installation)
 - [Usage](https://github.com/Coretteket/numpadipa/wiki/Usage)
