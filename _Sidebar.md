@@ -1,4 +1,4 @@
-- [Introduction](https://github.com/Coretteket/numpadipa/wiki/Introduction)
+- [Introduction](https://github.com/Coretteket/numpadipa/wiki/Home)
 - [Installation](https://github.com/Coretteket/numpadipa/wiki/Installation)
 - [Usage](https://github.com/Coretteket/numpadipa/wiki/Usage)
   - ...
