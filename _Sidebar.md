@@ -1,7 +1,7 @@
-- [Introduction](/1.-Introduction)
-- [Installation](/2.-Installation)
-- [Usage](/3.-Usage)
+- [Introduction](https://github.com/Coretteket/numpadipa/wiki/Introduction)
+- [Installation](https://github.com/Coretteket/numpadipa/wiki/Installation)
+- [Usage](https://github.com/Coretteket/numpadipa/wiki/Usage)
   - ...
   - ...
-- [Contribution](/4.-Contribution)
-- [Changelog](/5.-Changelog)
+- [Contribution](https://github.com/Coretteket/numpadipa/wiki/Contribution)
+- [Changelog](https://github.com/Coretteket/numpadipa/wiki/Changelog)
