@@ -18,4 +18,7 @@ These sixteen keys would not be enough, on their own, though. The International 
 ### Implementation
 The answer was simple: [modifier keys](https://en.wikipedia.org/wiki/Modifier_key). These are keys that, when pressed and held essentially enable another "layer" of the keyboard. I quickly decided on three modifiers: <kbd>Num Add</kbd>, <kbd>Num Enter</kbd> and <kbd>Num Ins</kbd>, which are the three larger keys on [most numpad sections](https://github.com/Coretteket/numpadipa/blob/master/img/numpadexample.png?raw=true). 
 
-This meant my keyboard now had four layers, and I could use 26 keys of the alphanumeric section of the keyboard to create *<sup>(26\*3=)</sup>* 78 new keys, almost enough to fit in the consonants and vowels. For the rest of the symbols required, I used the 0-9 keys of the alphanumeric section, leaving them the same in the primary layer, and 13 remaining keys of the numpad sections to create *<sup>(10\*3+13\*4=)</sup>* 82 new keys. For a total of 160 keys, more than I needed initially.
+This meant my keyboard now had four layers, and I could use 26 keys of the alphanumeric section of the keyboard to create *<sup>(26\*3=)</sup>* 78 new keys, almost enough to fit in the consonants and vowels. For the rest of the symbols required, I used the 0-9 keys of the alphanumeric section, leaving them the same in the primary layer, and 13 remaining keys of the numpad sections to create *<sup>(10\*3+13\*4=)</sup>* 82 new keys. For a total of 160 keys, it was more than I needed initially.
+
+### Contact
+...
